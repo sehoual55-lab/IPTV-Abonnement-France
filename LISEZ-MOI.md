@@ -28,7 +28,7 @@ C'est le **seul** fichier à modifier pour le contenu commercial. Il contient :
 **Tarifs actuels** (1re connexion) : Bronze 39,99 € / 12 mois · Gold 49,99 € / 15 mois +3 offerts ·
 Platinum 59,99 € / 15 mois +3 offerts · Exclusif 84,99 € / 24 mois +3 offerts.
 
-**WhatsApp** : +1 (661) 541-3954. Bouton flottant sur les 24 pages, bouton sur la page contact,
+**WhatsApp** : +44 7412 820613. Bouton flottant sur les 24 pages, bouton sur la page contact,
 et chaque bouton « Commander maintenant » ouvre WhatsApp avec un message pré-rempli contenant
 l'offre, la durée, le nombre de connexions et le total calculé.
 
