@@ -177,8 +177,8 @@ window.CONFIG = {
      --------------------------------------------------------------------- */
   codes_promo: {},
 
-  whatsapp: "16615413954",
-  whatsapp_affiche: "+1 (661) 541-3954",
+  whatsapp: "447412820613",
+  whatsapp_affiche: "+44 7412 820613",
   email: "contact@iptvabonnementfrance.store",
   endpoint: "https://script.google.com/macros/s/AKfycbzqtXNape9QR4xSbp6TGLPixkZjEhIY93Z-aMxbRiLpNDsajbAoPEFglfCQgBbvZwKZ/exec",
 
