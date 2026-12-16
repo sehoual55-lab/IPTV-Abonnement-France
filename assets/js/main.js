@@ -105,7 +105,7 @@
   }
 
   function total(base, n) {
-    return Math.round(base * multiplicateur(n) * 100) / 100;
+    return n <= 1 ? base : Math.round((Math.round(base * multiplicateur(n)) - 0.01) * 100) / 100;
   }
 
   function fmtPrix(v) {
@@ -192,7 +192,7 @@
   /* ------------------------------------------------------------ Tarifs -- */
   var zoneTarifs = $("[data-tarifs]");
   if (zoneTarifs && Array.isArray(C.offres)) {
-    var maxC = C.max_connexions || 5;
+    var maxC = C.max_connexions || 10;
     var pct  = Math.round((C.remise_connexion || 0) * 100);
 
     zoneTarifs.innerHTML = C.offres.map(function (o, idx) {
@@ -596,7 +596,7 @@
   if (zoneCmd && Array.isArray(C.offres)) {
     (function () {
       var params = new URLSearchParams(location.search);
-      var maxC   = C.max_connexions || 5;
+      var maxC   = C.max_connexions || 10;
       var promos = C.codes_promo || {};
       var idx = 0;
       C.offres.forEach(function (o, i) { if (o.id === params.get("offre")) idx = i; });

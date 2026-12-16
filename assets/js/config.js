@@ -13,10 +13,10 @@ window.CONFIG = {
      1. REMISE PROGRESSIVE SUR LES CONNEXIONS
      ---------------------------------------------------------------------
      La 1re connexion est au tarif normal. Chaque connexion supplémentaire
-     est facturée avec cette remise. 0.15 = 15 % moins cher.
+     est facturée avec cette remise. 0.10 = 10 % moins cher.
      --------------------------------------------------------------------- */
-  remise_connexion: 0.15,
-  max_connexions: 5,
+  remise_connexion: 0.10,
+  max_connexions: 10,
 
   /* ---------------------------------------------------------------------
      2. TARIFS
@@ -33,7 +33,7 @@ window.CONFIG = {
       id: "bronze",
       nom: "Bronze",
       duree: "12 mois",
-      bonus: "",
+      bonus: "+3 mois offerts",
       prix: 39.99,
       badge: "",
       badge_type: "bleu",
@@ -96,7 +96,7 @@ window.CONFIG = {
       id: "exclusif",
       nom: "Exclusif",
       duree: "24 mois",
-      bonus: "+3 mois offerts",
+      bonus: "",
       prix: 84.99,
       badge: "Meilleur rapport",
       badge_type: "vert",
