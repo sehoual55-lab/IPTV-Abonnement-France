@@ -212,7 +212,7 @@ SCHEMA_ORG = {
     "contactPoint": {
         "@type": "ContactPoint",
         "contactType": "service client",
-        "telephone": "+447412836986",
+        "telephone": "+16615413954",
         "availableLanguage": ["fr", "en"],
         "url": DOMAINE + "/contact/",
     },
